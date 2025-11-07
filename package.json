@@ -1,5 +1,5 @@
 {
-	"name": "mcp-wsl-exec",
+	"name": "@iflow-mcp/mcp-wsl-exec",
 	"version": "0.0.3",
 	"description": "A secure Model Context Protocol (MCP) server for executing commands in Windows Subsystem for Linux (WSL) with built-in safety features and validation",
 	"type": "module",
